@@ -1,5 +1,5 @@
   import { Link } from "react-router";
-  import '../Pages/CheckoutPage.css'
+  import './CheckoutPage.css'
 
 export function CheckoutHeader() {
   return(
